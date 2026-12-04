@@ -44,9 +44,10 @@ NCL Score Reports
 Report	Competition	Public link
 
 Individual Score Report	Fall 2026	View Individual Score Report
-- 
+- cyberskyline.com/report/T46MKBXFLGXE
+
 Team Score Report	Fall 2026	View Team Score Report
-- 
+- cyberskyline.com/report/K8XCUPLMPPRG
 
 
 🛠️ Skills & Tools
