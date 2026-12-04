@@ -3,7 +3,8 @@
 Ryan Kopper | Cybersecurity Portfolio
 
 Aspiring SOC Analyst / Digital Forensics Analyst / Incident Responder
-I am have been working as a Network Systems Administrator for a few years, and am on a journey to transition into the cybersecurity career field!
+
+I have been working as a Network Systems Administrator for a few years, and am on a journey to transition into the cybersecurity career field!
 
 Welcome to my cybersecurity portfolio! This repository highlights my background, experiences in Capture the Flag (CTF) competitions, and ongoing technical development.
 
@@ -12,12 +13,14 @@ Welcome to my cybersecurity portfolio! This repository highlights my background,
 
 I'm Ryan Kopper, a Network Administrator and SANS Student with an interest in all things cybersecurity. My background includes schooling at the University of British Columbia & now at SANS Technology Institute. I am active duty in the United States Air Force where I work as a Network Systems Administrator.
 
-How I Became Interested in Cybersecurity
+How I Became Interested in Cybersecurity?
+
 My interest in cybersecurity began at a young age, fueled by my passion for technology and building my own PCs. With both of my parents working in federal intelligence roles, cybersecurity became a natural intersection of my interests and their professional backgrounds. What fascinates me most about cybersecurity is how vast and constantly evolving the field is. Every day, I discover something new that leaves me amazed, much like an astronaut exploring the endless mysteries of space. My long-term goal is to become a Chief Information Security Officer (CISO), but I first hope to gain hands-on experience as a Security Operations Center (SOC) Analyst or in digital forensics to build a strong technical foundation.
 
 
 🚩 My CTF Experience
-I've participated in the National Cyber League (NCL) CTF Challenge to practice applying cybersecurity concepts in a hands-on environment.
+
+I've participated in the National Cyber League (NCL) CTF Challenge to practice applying cybersecurity concepts in a hands-on environment. I was also the captain of a team in a team based CTF Challenge.
 
 ### Reflection
 
@@ -66,4 +69,4 @@ NCL policy reminder: Do not publish public-facing write-ups, flags, challenge pr
 📫 Connect With Me
 - LinkedIn: ryan-kopper
 - GitHub: kopperryan
-- Email (optional): kopperryan@gmail.com
+- Email: kopperryan@gmail.com
